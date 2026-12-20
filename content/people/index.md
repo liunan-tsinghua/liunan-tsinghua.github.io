@@ -27,6 +27,7 @@ sections:
         ## Alumni
         - Benek Duan, Postdoctoral, 2025-2026
         - Jian Li, PhD, 2026
+        - Yuan Gao, PhD, 2026
         - Zhen Guo, MPhil, 2026
         - Hui Yan Chit, MPhil, 2025
         - Wenxiong Wu, MPhil, 2026
