@@ -1,7 +1,7 @@
 ---
 # Display name
 title: Ester Liu
-weight: 50
+weight: 26
 # Full Name (for SEO)
 first_name: Ester
 last_name: Liu
@@ -10,7 +10,7 @@ last_name: Liu
 superuser: false
 
 # Role/position
-role: Research Assistant<br>B.S. - HKU
+role: MPhil Student <br>B.S. - HKU
 
 # Organizations/Affiliations
 organizations:
